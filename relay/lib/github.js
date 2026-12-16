@@ -1,4 +1,4 @@
-// © 2026 김용현
+
 // 중계 서버 공통 로직 — 토큰은 서버 환경변수에만 있고, 수강생 브라우저에는 가지 않는다
 import { createHmac, timingSafeEqual } from 'node:crypto';
 
