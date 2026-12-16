@@ -14,7 +14,7 @@ const jitter = (base) => base + Math.floor(Math.random() * base);
 // ---------- CORS ----------
 /** 허용된 출처면 CORS 헤더를 붙이고 true. OPTIONS 요청은 여기서 끝낸다 */
 export function cors(req, res) {
-  const allowed = env('ALLOWED_ORIGINS', https://Shooy31.github.io').split(',').map((s) => s.trim());
+  const allowed = env('ALLOWED_ORIGINS', 'https://Shooy31.github.io').split(',').map((s) => s.trim());
   const origin = req.headers.origin || '';
   if (allowed.includes(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
