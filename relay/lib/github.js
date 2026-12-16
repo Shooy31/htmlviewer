@@ -3,7 +3,7 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
 
 const env = (k, d = '') => (process.env[k] || d).trim();
-const OWNER = () => env('GITHUB_OWNER', 'yhk1m');
+const OWNER = () => env('GITHUB_OWNER', 'Shooy31');
 const REPO = () => env('GITHUB_REPO', 'htmlviewer');
 const BRANCH = () => env('GITHUB_BRANCH', 'main');
 export const MAX_BYTES = Number(env('MAX_BYTES', '2000000'));
@@ -14,7 +14,7 @@ const jitter = (base) => base + Math.floor(Math.random() * base);
 // ---------- CORS ----------
 /** 허용된 출처면 CORS 헤더를 붙이고 true. OPTIONS 요청은 여기서 끝낸다 */
 export function cors(req, res) {
-  const allowed = env('ALLOWED_ORIGINS', 'https://html.bgnl.kr,https://yhk1m.github.io').split(',').map((s) => s.trim());
+  const allowed = env('ALLOWED_ORIGINS', https://Shooy31.github.io').split(',').map((s) => s.trim());
   const origin = req.headers.origin || '';
   if (allowed.includes(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
